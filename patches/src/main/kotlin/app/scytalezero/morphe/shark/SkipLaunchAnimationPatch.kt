@@ -3,11 +3,11 @@ package app.scytalezero.morphe.shark
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
+import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.literal
 import app.morphe.patcher.methodCall
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
-import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 
 private const val LAUNCH_ACTIVITY = "Lcom/sharkninja/shark/v2/LaunchActivity;"
 
@@ -44,19 +44,19 @@ val skipLaunchAnimationPatch = patch(
             val durationInstruction = getInstruction<FiveRegisterInstruction>(durationIndex)
             addInstructions(
                 durationIndex,
-                "const-wide/16 v${durationInstruction.registerE}, 0x1",
+                "const-wide/16 v${durationInstruction.registerD}, 0x1",
             )
 
             val repeatIndex = launchAnimationFingerprint.instructionMatches[2].index + 1
             val repeatInstruction = getInstruction<FiveRegisterInstruction>(repeatIndex)
-            val repeatCountRegister = getInstruction<OneRegisterInstruction>(repeatIndex - 1).registerA
-            check(repeatInstruction.registerD != repeatCountRegister) {
-                "Unexpected animator and repeat-count register overlap."
-            }
             addInstructions(
                 repeatIndex,
-                "const/4 v$repeatCountRegister, 0x0",
+                """
+                    const/4 t0, 0x0
+                    invoke-virtual { v${repeatInstruction.registerC}, t0 }, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+                """,
             )
+            replaceInstruction(repeatIndex + 2, "nop")
         }
     }
 }
