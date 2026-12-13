@@ -10,17 +10,17 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.scytalezero.morphe.shark"
 
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "scytalezero SharkClean patches"
+        description = "Personal Morphe patches for SharkClean"
+        source = "https://github.com/scytalezero/morphe-shark-patches"
+        author = "scytalezero"
+        contact = "https://github.com/scytalezero/morphe-shark-patches/issues"
+        website = "https://github.com/scytalezero/morphe-shark-patches"
         license = "GPLv3"
     }
 }
