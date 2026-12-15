@@ -17,11 +17,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.2](https://github.com/scytalezero/morphe-shark-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.3](https://github.com/scytalezero/morphe-shark-patches/releases/tag/v1.0.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**SharkClean**](PATCHES.md#sharkclean-comsharkninjashark) | 1 | `experimental 6.32.0` | [`com.sharkninja.shark`](https://play.google.com/store/apps/details?id=com.sharkninja.shark) |
+| 1 | [**SharkClean**](PATCHES.md#sharkclean-comsharkninjashark) | 3 | `6.32.0` | [`com.sharkninja.shark`](https://play.google.com/store/apps/details?id=com.sharkninja.shark) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
