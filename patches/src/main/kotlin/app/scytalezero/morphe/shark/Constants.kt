@@ -13,7 +13,7 @@ object Constants {
         targets = listOf(
             AppTarget(
                 version = "6.32.0",
-                isExperimental = true,
+                isExperimental = false,
             ),
         ),
     )

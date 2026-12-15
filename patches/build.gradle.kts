@@ -13,10 +13,9 @@ plugins {
 group = "app.scytalezero.morphe.shark"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
         name = "scytalezero SharkClean patches"
-        description = "Personal Morphe patches for SharkClean"
+        description = "SharkClean launch spinner and installer-source patches"
         source = "https://github.com/scytalezero/morphe-shark-patches"
         author = "scytalezero"
         contact = "https://github.com/scytalezero/morphe-shark-patches/issues"

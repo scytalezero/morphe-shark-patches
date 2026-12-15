@@ -5,9 +5,9 @@ import app.morphe.patcher.patch.resourceXml
 
 /** Preserves launch callbacks while replacing the artwork with a loading spinner. */
 val showLaunchSpinnerPatch = patch(
-    name = "Show launch spinner (experimental)",
+    name = "Show launch spinner",
     description = "Replaces SharkClean's launch artwork with a centered loading spinner while startup continues.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(Constants.SHARKCLEAN)
 

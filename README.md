@@ -1,8 +1,10 @@
 # scytalezero SharkClean patches
 
-Personal Morphe patches for the SharkClean Android app.
+Community patch bundle for SharkClean (`com.sharkninja.shark`), tested with version 6.32.0 (APKM).
 
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+The default patches shorten the robot launch animation without removing its startup callback, show a centered loading spinner while the app starts, and select Google Play as the installer-source spoof. The spinner changes only the launch appearance; it does not accelerate authentication or dashboard loading. Tested on a device with SharkClean 6.32.0. Other versions are not supported.
+
+This is an independent patch bundle, not affiliated with SharkNinja or the Morphe project. No SharkClean APK or signing keys are distributed in this repository. Patch your own original APKM; repackaging changes the app signature and may require uninstalling the original app (back up data first).
 
 ### How to use these patches
 
